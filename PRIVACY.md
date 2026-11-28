@@ -26,7 +26,3 @@ As in any Claude Code session, what Claude reads is sent to Anthropic under Anth
 Code changes, commits, pushes, pull requests and acknowledgments each wait for your yes.
 
 Questions: open an issue on [GitHub](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude/issues). Security reports: [SECURITY.md](SECURITY.md).
-
-## Confidentialité
-
-Le plugin Perf Sentinel ne collecte aucune donnée : ni télémétrie, ni compte, ni serveur. Il appelle l'API publique de GitHub, sans jeton, pour comparer la version locale de `perf-sentinel` à la dernière publiée. Il lit les constats de production sur le Perf Sentinel Hub que vous lui indiquez, avec le jeton du CLI, que Claude ne lit jamais. Il n'écrit sur ce Hub (`hub ack`) qu'après votre accord. Les traces de test, l'analyse et le classement restent sur votre machine. Ce que Claude lit, dont le classement des constats, part chez Anthropic comme dans toute session Claude Code.
