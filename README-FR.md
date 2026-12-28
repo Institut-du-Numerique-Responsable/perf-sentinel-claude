@@ -7,6 +7,8 @@
 
 🇬🇧 [English version](README.md)
 
+🌐 **Pour découvrir Perf Sentinel, nous recommandons le site plutôt que ce README :** [perf-sentinel.dev](https://perf-sentinel.dev/fr/), avec une démo en direct, un [guide](https://perf-sentinel.dev/fr/guide), un [synoptique animé](https://perf-sentinel.dev/synoptique/?lang=fr) et la [documentation](https://perf-sentinel.dev/docs/fr/).
+
 # Plugin Perf Sentinel pour Claude Code
 
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-CC785C?logo=claude&logoColor=white)](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude)
@@ -64,7 +66,7 @@ La précision, optionnelle, restreint ce qu'il faut tester, par exemple à un mo
 
 Cette commande lit dans Perf Sentinel Hub les findings de production des services du dépôt courant, via le CLI `perf-sentinel`. Connectez-vous avec `perf-sentinel login --hub <url>` : le jeton dure jusqu'à 8 heures, puis il faut se reconnecter. Le skill classe les findings des 7 derniers jours complets par I/O évitables : d'abord les N+1 et les redondants, puis les lents par risque, puis les structurels. Il travaille ensuite selon l'un des deux modes suivants :
 
-- Classement seul : il s'arrête au classement, un tableau que vous pouvez transmettre aux équipes. Indiquez « rank only » dans la précision.
+- Classement seul : il s'arrête au classement, un tableau que vous pouvez transmettre aux équipes. Indiquez "rank only" dans la précision.
 - Classement puis correction : il propose des lots d'un seul type de finding, les corrige sur une branche par lot et passe la main à `perf-tests` pour un test de non-régression qui prouve chaque correction. Il demande avant chaque modification, et avant d'acquitter un finding dans le Hub.
 
 La précision restreint le travail à un service, un type de finding, un environnement ou une URL de Hub. Elle peut aussi être le chemin d'un fichier JSON enregistré avec `perf-sentinel hub findings --format json`, alors classé sans contacter le Hub.
