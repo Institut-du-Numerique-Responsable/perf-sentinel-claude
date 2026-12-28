@@ -5,6 +5,8 @@
   </picture>
 </p>
 
+🇫🇷 [Lire en français](README-FR.md)
+
 # Perf Sentinel plugin for Claude Code
 
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-CC785C?logo=claude&logoColor=white)](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude)
