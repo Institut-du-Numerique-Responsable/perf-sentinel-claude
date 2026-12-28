@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-blanc.svg">
+    <img src="https://raw.githubusercontent.com/Institut-du-Numerique-Responsable/.github/main/profile/assets/inr-logo-horizontal-couleur.svg" alt="Institut du Numérique Responsable" width="300">
+  </picture>
+</p>
+
+🇫🇷 [Lire en français](README-FR.md)
+
 # Perf Sentinel plugin for Claude Code
 
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-plugin-CC785C?logo=claude&logoColor=white)](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude)
